@@ -1,0 +1,6 @@
+click>=8.0
+aiohttp>=3.9
+fastapi>=0.104
+uvicorn>=0.25
+pyyaml>=6.0
+rich>=13.0
